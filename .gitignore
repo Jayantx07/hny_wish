@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Exclude large local screen recording (exceeds GitHub 100 MB limit)
+Screen Recording *.mp4
+*.mp4
+
+# Exclude local untouched photo backup duplicates (clean photos live in public/photos/)
+photos_backup/
